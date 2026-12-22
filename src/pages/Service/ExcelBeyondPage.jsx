@@ -13,29 +13,28 @@ export const ExcelBeyondPage = () => {
 
       <div className="flex flex-col gap-6 w-full lg:w-[60%] text-[18px] md:text-[20px] lg:text-[18px]">
         <h1 className="font-bold text-black text-2xl md:text-4xl lg:text-5xl">
-          Excel Beyond: Elevating Your Possibilities
+          Our Services
         </h1>
         <p>
-          TSS Advertising stands as your dynamic and visionary advertising
-          partner, driven by a commitment to delivering an extensive array of
-          creative and innovative services.
+          Brandpro Exhibition Event Company Limited provides comprehensive
+          exhibition, event, printing, and branding solutions, including:
         </p>
 
-        <p>
-          With our roots dating back to our establishment in 2008, TSS has
-          witnessed exponential growth and now comprises a formidable team of
-          400 dedicated professionals spread across various divisions.
-          Leveraging our in-house production units strategically located in
-          Jeddah, Riyadh, Dammam, UAE, Bahrain, Qatar, Kuwait, Oman, and Egypt,
-          we have a robust presence throughout the Middle East region.
-        </p>
+        <ul className="list-disc list-inside">
+          <li>Exhibition Stand Design & Construction</li>
+          <li>Shell Scheme Booth Rental & Installation</li>
+          <li>Custom Exhibition Booth Fabrication</li>
+          <li>Trade Fair & Event Infrastructure</li>
+          <li>Event Branding & Brand Activation</li>
+          <li>Large-Format Printing & Signage</li>
+          <li>Corporate Printing & Promotional Materials</li>
+          <li>Custom Souvenirs & Gift Branding</li>
+          <li>Stage Backdrops & Display Production</li>
+          <li>Advertising & Promotional Displays</li>
+        </ul>
 
         <p>
-          Our service offerings are both comprehensive and diverse, enabling us
-          to cater to a wide spectrum of needs. We specialize in strategic
-          advertising/marketing, event management, fabrication, and
-          communication services through state-of-the-art technology & qualified
-          trained personnel.
+          From concept and design to production, installation, and execution, we deliver innovative solutions that bring brands to life across West and East Africa.
         </p>
       </div>
     </div>

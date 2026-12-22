@@ -6,11 +6,6 @@ import { ArrowButton } from "../../components/globals/ArrowButton";
 export const BlogMain = () => {
   return (
     <div className="p-5 md:p-20 lg:p-5 flex flex-col gap-10 items-center">
-      <span className="text-lg lg:text-xl">
-        Portfolio of Leading Branding Company and Branding Agency in Riyadh,
-        Dubai, Oman, Egypt, Bahrain, Jeddah, Dammam, India
-      </span>
-
       <div className="w-full flex flex-col lg:flex-row items-center justify-center gap-2">
         <div className="grid grid-cols-3 gap-4 md:flex ">
           {blogData?.map((item, i) => (

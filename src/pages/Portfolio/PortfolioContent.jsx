@@ -5,8 +5,7 @@ export const PortfolioContent = () => {
   return (
     <div className="p-5 md:p-20 lg:p-5 flex flex-col gap-10 items-center">
       <span className="text-lg lg:text-xl text-center lg:text-left">
-        Display Stand Manufacturers in Saudi Arabia, Riyadh, Jeddah, Dubai,
-        Egypt, Oman, Bahrain
+        Display Stand Manufacturers in Nigeria, West & East Africa.
       </span>
 
       <div className="w-full grid items-center justify-center grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">

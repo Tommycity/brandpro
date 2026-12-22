@@ -9,7 +9,7 @@ export const BouquetPage = () => {
         <h1 className="text-white text-3xl md:text-5xl lg:text-6xl font-medium">
           Our Bouquet of Services
         </h1>
-        <ArrowButton title="VIEW ALL SERVICES" color="white" />
+        <ArrowButton title="VIEW ALL SERVICES" color="white" referencelink="/services"/>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-1 md:w-full lg:grid-cols-3 w-full lg:gap-10">

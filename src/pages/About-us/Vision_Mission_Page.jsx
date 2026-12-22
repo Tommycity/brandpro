@@ -9,8 +9,9 @@ export const Vision_Mission_Page = () => {
             OUR VISION
           </span>
           <span className="text-[16px] md:text-[18px] lg:text-lg w-full lg:w-[65%] z-10">
-            To be a leader globally in the businesses we operate by empowering
-            our customers and enriching the lives of people.
+            To become one of Africa’s leading exhibition, event infrastructure,
+            printing, and brand experience companies, recognised for innovation,
+            excellence, and exceptional service delivery.
           </span>
 
           <div className="absolute top-0 left-0 bg-black/70 w-full h-full rounded-xl"></div>
@@ -20,8 +21,26 @@ export const Vision_Mission_Page = () => {
             OUR MISION
           </span>
           <span className="text-lg lg:w-[65%] z-10 md:text-[18px]">
-            Providing solutions to empower and enrich people and organizations
+            To empower businesses and organisations with creative, reliable, and
+            professionally executed exhibition and branding solutions that
+            enhance visibility, strengthen brand identity, and create memorable
+            experiences.
           </span>
+          <div className="absolute top-0 left-0 bg-black/70 w-full h-full rounded-xl"></div>
+        </div>
+
+        <div className="relative about-us-promise-image flex flex-col lg:flex-row items-center gap-3 w-full h-[220px] text-white p-4 lg:px-20 rounded-xl">
+          <span className="font-bold text-[30px] lg:text-[45px] w-full lg:w-[40%] z-10">
+            OUR PROMISE
+          </span>
+          <span className="text-[16px] md:text-[18px] lg:text-lg w-full lg:w-[65%] z-10">
+            At Brandpro, we don’t just produce exhibition stands or print
+            branding materials. We create platforms for businesses to connect,
+            communicate, compete, and grow. From concept to construction. From
+            printing to presentation. From local markets to international
+            exhibitions — Brandpro brings your brand to life.
+          </span>
+
           <div className="absolute top-0 left-0 bg-black/70 w-full h-full rounded-xl"></div>
         </div>
       </div>

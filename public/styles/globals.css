@@ -79,6 +79,12 @@ p {
   background-repeat: no-repeat;
   background-size: cover;
 }
+.about-us-promise-image {
+  background: url(.././imgs/home/Services.webp);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
 .about-us-mision-image {
   background: url(.././imgs/home/mission.jpg);
   background-position: center center;

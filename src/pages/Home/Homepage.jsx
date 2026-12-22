@@ -14,7 +14,7 @@ export const Homepage = () => {
       <ArtOfImpactingpage />
       <BouquetPage />
       <Portfolio />
-      <UpcomingEvents />
+      {/* <UpcomingEvents /> */}
       <BlogToRead />
       <ContactSlider />
       <Footer />

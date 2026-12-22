@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { middleMenuData, rightMenuData } from "../../utils/data";
 import { FaGlobeAfrica } from "react-icons/fa";
 import { Appbutton } from "../globals/Appbutton";
@@ -92,9 +92,15 @@ export const Navbar = () => {
                 </div>
               </div>
             ) : (
-              <Link className="flex uppercase header-menu-link" to={item?.url}>
+              <NavLink
+                end
+                className={({ isActive }) =>
+                  `flex uppercase header-menu-link ${isActive ? "text-[#da4141]" : ""}`
+                }
+                to={item?.url}
+              >
                 {item?.title}
-              </Link>
+              </NavLink>
             )}
           </div>
         ))}
@@ -105,15 +111,15 @@ export const Navbar = () => {
         <div className="relative dropdown-trigger">
           <div
             className="flex items-center gap-2 cursor-pointer header-menu-link"
-            onClick={() => toggleDropdown("saudi")}
+            onClick={() => toggleDropdown("east-africa")}
           >
-            <span className="">SAUDI</span>
+            <span className="">EAST AFRICA</span>
             <TiArrowSortedDown className="" />
           </div>
 
           <div
             className={
-              dropdownOpen && dropdownOpen === "saudi"
+              dropdownOpen && dropdownOpen === "east-africa"
                 ? "absolute bg-white shadow-2xl py-3 px-2 rounded-md text-black flex flex-col gap-1 top-[30px] -left-2 z-10 dropdown-content"
                 : "hidden"
             }
@@ -191,38 +197,41 @@ export const Navbar = () => {
                     </div>
                   </div>
                 ) : (
-                  <Link
-                    className="flex uppercase header-menu-link"
+                  <NavLink
+                    end
+                    className={({ isActive }) =>
+                      `flex uppercase header-menu-link ${isActive ? "text-[#da4141]" : ""}`
+                    }
                     to={item?.url}
                     onClick={closeMobileMenu}
                   >
                     {item?.title}
-                  </Link>
+                  </NavLink>
                 )}
               </div>
             ))}
           </div>
 
-          {/* bottom: SAUDI dropdown and other items (mobile) */}
+          {/* bottom: EAST AFRICA dropdown and other items (mobile) */}
           <div className="flex flex-col gap-4">
             <div className="relative dropdown-trigger">
               <div
                 className="flex items-center gap-2 cursor-pointer header-menu-link mt-4"
                 onClick={() =>
                   setSubmenuOpenIndex(
-                    submenuOpenIndex && submenuOpenIndex === "saudi"
+                    submenuOpenIndex && submenuOpenIndex === "east-africa"
                       ? null
-                      : "saudi",
+                      : "east-africa",
                   )
                 }
               >
-                <span className="">SAUDI</span>
+                <span className="">EAST AFRICA</span>
                 <TiArrowSortedDown className="" />
               </div>
 
               <div
                 className={
-                  submenuOpenIndex && submenuOpenIndex === "saudi"
+                  submenuOpenIndex && submenuOpenIndex === "east-africa"
                     ? "absolute bg-white shadow-2xl py-3 px-2 rounded-md text-black flex flex-col gap-1 top-[55px] -left-2 z-10 dropdown-content"
                     : "hidden"
                 }

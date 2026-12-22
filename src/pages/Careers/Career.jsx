@@ -11,7 +11,7 @@ export const Career = () => {
   return (
     <div>
       <Navbar />
-      <Global_Herosection title="Join TSS Family" />
+      <Global_Herosection title="Join Brandpro Family" />
 
       <div className="p-5 md:p-20 lg:p-5 w-full flex flex-col gap-5">
         <div className="flex flex-col gap-3 items-center">

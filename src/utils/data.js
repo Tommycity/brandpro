@@ -22,12 +22,11 @@ export const middleMenuData = [
 ];
 
 export const rightMenuData = [
-  { title: "SAUDI", url: "/saudi" },
-  { title: "DUBAI", url: "/dubai" },
-  { title: "EGYPT", url: "/egypt" },
-  { title: "OMAN", url: "/oman" },
-  { title: "BAHRAIN", url: "/bahrain" },
-  { title: "INDIA", url: "/india" },
+  { title: "KENYA", url: "/kenya" },
+  { title: "TANZANIA", url: "/tanzania" },
+  { title: "UGANDA", url: "/uganda" },
+  { title: "ETHIOPIA", url: "/ethiopia" },
+  { title: "RWANDA", url: "/rwanda" }
 ];
 
 export const motto = [
@@ -827,49 +826,7 @@ export const careerPositionCard = [
     image: ["map-pin.svg", "time.svg"],
     location: "Bengaluru",
     duration: "Full Time",
-  },
-  {
-    title: "Events/Exhibiton 3D Designer",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Bengaluru",
-    duration: "Full Time",
-  },
-  {
-    title: "Business Development Executive",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Riyadh, Jeddah",
-    duration: "Full Time",
-  },
-  {
-    title: "Assistant Branch Manager",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Jeddah",
-    duration: "Full Time",
-  },
-  {
-    title: "Assistant Branch Manager",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Jeddah",
-    duration: "Full Time",
-  },
-  {
-    title: "Assistant Branch Manager",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Jeddah",
-    duration: "Full Time",
-  },
-  {
-    title: "Assistant Branch Manager",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Jeddah",
-    duration: "Full Time",
-  },
-  {
-    title: "Assistant Branch Manager",
-    image: ["map-pin.svg", "time.svg"],
-    location: "Jeddah",
-    duration: "Full Time",
-  },
+  }
 ];
 
 export const contactFormData = [

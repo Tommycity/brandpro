@@ -34,8 +34,22 @@ export const ContactSlider = () => {
         <div className="flex items-center gap-4 hover:bg-gray-100 p-4 rounded-md transition-colors duration-300">
           <IoLocationOutline className="lg:text-[22px]" />
           <div className="flex flex-col">
-            <span>17, Awe Street, Somolu, Lagos</span>
-            <span>7, Bailey Street, Somolu Lagos</span>
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("17, Awe Street, Somolu, Lagos")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline focus-visible:underline"
+            >
+              17, Awe Street, Somolu, Lagos
+            </a>
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("9, Bailey Street, off Oguntolu Street, Somolu Lagos")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline focus-visible:underline"
+            >
+              9, Bailey Street, off Oguntolu Street, Somolu Lagos
+            </a>
           </div>
         </div>
       </div>

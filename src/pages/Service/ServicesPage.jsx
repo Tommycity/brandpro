@@ -14,6 +14,7 @@ export const ServicesPage = () => {
       <Global_Herosection
         title="We Turn Your Ideas Into Gorgeous Products"
         width="600px"
+        titleClassName="xl:mx-auto"
       />
       <ExcelBeyondPage />
       <BrandEverywhere />

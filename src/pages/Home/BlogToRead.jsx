@@ -18,7 +18,7 @@ export const BlogToRead = () => {
         <h2 className="text-3xl md:text-5xl font-bold text-[#282A39]">
           Blogs to Read
         </h2>
-        <ArrowButton title="VIEW MORE" />
+        <ArrowButton title="VIEW MORE" referencelink="/blog"/>
       </div>
 
       {/* ── Slide track ── */}

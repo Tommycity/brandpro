@@ -7,7 +7,7 @@ export const Portfolio = () => {
   return (
     <div>
       <Navbar />
-      <Global_Herosection title="Outshine the Competition" width="1000px" />
+      <Global_Herosection title="Outshine the Competition" />
       <PortfolioContent />
       <Footer />
     </div>

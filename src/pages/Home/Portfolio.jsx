@@ -7,7 +7,7 @@ export const Portfolio = () => {
     <div className="flex flex-col py-16">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between px-5 lg:px-8 text-black mb-8">
         <h1 className="text-5xl lg:text-6xl font-medium">Portfolio</h1>
-        <ArrowButton title="VIEW ALL SERVICES" />
+        <ArrowButton title="VIEW ALL SERVICES" referencelink="/portfolio"/>
       </div>
 
       <div className="marquee-container w-full h-[200px] lg:h-[350px]  mb-8">

@@ -16,7 +16,7 @@ export const Facilities = () => {
         <span className="text-2xl lg:text-4xl font-bold text-center lg:text-left">
           Reveal the Power of Your Brand
         </span>
-        <span className="text-xl md:text-sm">TSS ADVERTISING</span>
+        <span className="text-xl md:text-sm uppercase">Brandpro Exhibition Event Company Limited</span>
       </div>
     </div>
   );

@@ -3,7 +3,7 @@ import { aboutPageTeamSection } from "../../utils/data";
 
 export const RecentTeamActivities = () => {
   return (
-    <div className="container flex flex-col w-full">
+    <div className="container xl:max-w-none flex flex-col w-full">
       <h1 className="font-bold text-5xl mb-10">Recent Team Activities</h1>
 
       <div className="w-full lg:h-[500px] flex flex-col lg:flex-row items-center gap-8">
