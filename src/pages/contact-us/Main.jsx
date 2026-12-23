@@ -37,14 +37,6 @@ export const Main = () => {
         </span>
       </div>
 
-      <div className="flex items-center mt-4 gap-3">
-        <input type="checkbox" name="" id="" className="bg-white" />
-        <span className="text-[16px] lg:text-lg">
-          Yes, I would like TSS to contact me based on the information provided
-          above.
-        </span>
-      </div>
-
       <div className="text-center mt-15">
         <Appbutton title="SUBMIT" fontSize="16px" color="white" />
       </div>

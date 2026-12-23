@@ -15,8 +15,7 @@ export const About_Us_page = () => {
     <div>
       <Navbar />
       <Global_Herosection
-        title="We Know the Middle
-East Better"
+        title="WE KNOW THE AFRICA EXHIBITION EVENTS BETTER"
         width="100%"
       />
       <BringingBrandPage />

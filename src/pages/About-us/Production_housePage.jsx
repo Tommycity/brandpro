@@ -4,19 +4,6 @@ import { aboutPageCard, aboutPageCardTwo } from "../../utils/data";
 export const Production_housePage = () => {
   return (
     <div className="p-5 md:p-20 lg:p-5 bg-black">
-      <div className="flex flex-col gap-3 items-center mx-auto">
-        <h1 className="text-[#282a39] text-xl lg:text-[40px] text-center font-bold lg:w-[750px]">
-          Journey of a production house to a full-fledged one stop solution for
-          GCC
-        </h1>
-        <p className="text-lg text-center lg:w-[700px]">
-          Weaving our way through countless narratives, our story culminates and
-          reaches its crescendo, marking a transformative evolution from a mere
-          production unit into a comprehensive one-stop solution for GCC. As we
-          reflect on our journey, we find ourselves in a relentless pursuit of
-          determination.
-        </p>
-      </div>
 
       <div className=" relative lg:w-[100%] mx-auto lg:border-2 lg:px-10 py-14 grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-14 justify-between lg:mt-20 border-l-0 lg:border-l-0 rounded-[40px] rounded-tl-none rounded-bl-none">
         {aboutPageCard?.map((item, i) => (
@@ -114,12 +101,12 @@ export const Production_housePage = () => {
             2008-2012
           </span>
         </div>
-        <div className="absolute top-[29%] left-25 mx-auto md:left-[36%] md:top-[580px] lg:left-[40%] lg:-top-10 bg-black">
+        <div className="absolute top-[30%] left-25 mx-auto md:left-[36%] md:top-[580px] lg:left-[40%] lg:-top-10 bg-black">
           <span className="text-[30px] lg:text-[50px] font-bold text-[#ee682f]">
             2013-2014
           </span>
         </div>
-        <div className="absolute top-[66%] right-28 md:right-72 md:top-[1230px] lg:right-24 lg:-top-10 bg-black">
+        <div className="absolute top-[960px] right-28 md:right-72 md:top-[1230px] lg:right-24 lg:-top-10 bg-black">
           <span className="text-[30px] lg:text-[50px] font-bold text-[#ee682f]">
             2015-2016
           </span>
